@@ -1,0 +1,72 @@
+========================================================================================
+DATA AND INTERNET SECURITY (PEC-CSD702C) - SYLLABUS & QUESTION BANK ANALYSIS
+========================================================================================
+
+1. OVERVIEW & FILE INVENTORY
+----------------------------
+- Official Syllabus (CSE-DS Sem VII): PEC-CSD702C - Data and Internet Security
+  (Program Elective-V | 3L | 3 Credits | 45 Hours | 100 Marks)
+  Source: B.Tech_CSE-DS_Sem7_Simplified_Syllabus.txt
+- Question Bank PDFs (Brainware University, B.Tech.(CSE)-DS-2022, PEC-CSD702C):
+  Total Extracted Questions: 396
+    * Multiple Choice Questions (MCQs): 180 -> questions.json / questions.js (Q1..Q180, Roman (i)..(clxxx))
+    * Short Answer Type Questions:      108 -> short_questions_QB.txt & short_questions_only.txt (Q1..Q108)
+    * Long Answer Type Questions:       108 -> long_questions_QB.txt & long_questions_only.txt (Q1..Q108)
+
+
+2. MODULE-WISE SYLLABUS HOURS vs. QUESTION BANK COVERAGE
+--------------------------------------------------------
+Syllabus Total: 45 Lecture Hours across 6 Modules | Question Bank Total: 396 Questions
+
++--------------------------------------------------------------+-----+-------+-----+-------+------+-------+-------+
+| Module                                                       | Hrs | % Hrs | MCQ | Short | Long | Total |  % QB |
++--------------------------------------------------------------+-----+-------+-----+-------+------+-------+-------+
+| Module I:   Introduction to Data Security & Cryptography     |  6H | 13.3% |  29 |    18 |   18 |    65 | 16.4% |
+| Module II:  Hash Functions & Random Number Generation        |  6H | 13.3% |  30 |    18 |   18 |    66 | 16.7% |
+| Module III: Symmetric Ciphers, MACs & Authentication         |  9H | 20.0% |  30 |    18 |   18 |    66 | 16.7% |
+| Module IV:  Public Key Signatures & Internet Security Prot.  |  9H | 20.0% |  30 |    18 |   18 |    66 | 16.7% |
+| Module V:   Public Key Infrastructure (PKI)                  |  9H | 20.0% |  30 |    18 |   18 |    66 | 16.7% |
+| Module VI:  Network Threats & Protection Mechanisms          |  6H | 13.3% |  31 |    18 |   18 |    67 | 16.9% |
++--------------------------------------------------------------+-----+-------+-----+-------+------+-------+-------+
+| TOTAL                                                        | 45H | 100%  | 180 |   108 |  108 |   396 | 100%  |
++--------------------------------------------------------------+-----+-------+-----+-------+------+-------+-------+
+
+Key Alignment Observations:
+- Every module is evenly covered in Short (18 each) and Long (18 each) across all 6 Bloom's
+  taxonomy levels (Remember, Understand, Apply, Analyze, Evaluate, Create).
+- MCQs map sequentially to Modules I-VI:
+    * Module I:   Q1 - Q29   (29 MCQs) | Short Q1 - Q18   | Long Q1 - Q18
+    * Module II:  Q30 - Q59  (30 MCQs) | Short Q19 - Q36  | Long Q19 - Q36
+    * Module III: Q60 - Q89  (30 MCQs) | Short Q37 - Q54  | Long Q37 - Q54
+    * Module IV:  Q90 - Q119 (30 MCQs) | Short Q55 - Q72  | Long Q55 - Q72
+    * Module V:   Q120 - Q149(30 MCQs) | Short Q73 - Q90  | Long Q73 - Q90
+    * Module VI:  Q150 - Q180(31 MCQs) | Short Q91 - Q108 | Long Q91 - Q108
+
+
+3. COURSE OUTCOMES (CO1 - CO5)
+------------------------------
+- CO1: Define and understand the concepts of confidentiality, integrity, and availability for network security.
+- CO2: Explain attacks, vulnerabilities, and threats, and analyze the use of cryptography to achieve security goals with symmetric and asymmetric key cryptography.
+- CO3: Apply and analyze encryption systems for large data using various modes of encryption.
+- CO4: Examine and evaluate digital signature mechanisms using public key cryptosystems.
+- CO5: Evaluate and analyze threats to a computer network and protection mechanisms including Firewall, IDS, and IPS.
+
+
+4. SOURCE PDF ERRATA & NOTES (MCQ QUESTION BANK)
+------------------------------------------------
+1. Missing "(Correct Answer)" markers in PEC-CSD702C_MCQ.pdf:
+   - Q24 (xxiv), Q26 (xxvi), Q27 (xxvii), Q28 (xxviii), Q29 (xxix) omitted the
+     "(Correct Answer)" label in the source PDF. In all 5 cases, option (A) is verified
+     to be the correct answer and is marked as "a" in questions.json with a note.
+2. Question/Answer Key Discrepancies in PEC-CSD702C_MCQ.pdf:
+   - Q137 (cxxxvii): "Differentiate between a root CA and an intermediate CA."
+     The source PDF marks (b) "Intermediate CA only encrypts traffic" as (Correct Answer),
+     even though (c) "Root CA sits at the top and intermediate CA signs end-user certificates"
+     is technically accurate. questions.json preserves (b) to match the official QB key and
+     displays an explanatory note.
+   - Q179 (clxxix): "Identify the effective role of Firewall."
+     The source PDF marks (b) "Run penetration test or packet capture" as (Correct Answer),
+     which describes testing firewall effectiveness rather than its role. Preserved as (b)
+     with an explanatory note.
+3. Escaped apostrophes (`\'`) from the source PDF export were normalized to `'`.
+========================================================================================

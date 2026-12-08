@@ -1,0 +1,245 @@
+========================================================================================
+DATA AND INTERNET SECURITY (Course Code: PEC-CSD702C) - QUESTIONS ONLY
+LONG ANSWER TYPE QUESTIONS (Q1 - Q108) (Total: 108)
+========================================================================================
+
+----------------------------------------------------------------------------------------
+MODULE I: INTRODUCTION TO DATA SECURITY & CRYPTOGRAPHY (Q1 - Q18)
+----------------------------------------------------------------------------------------
+
+1. Define the three core goals of data security: confidentiality, integrity, and availability.
+
+2. List the common features of symmetric and asymmetric key cryptographic systems.
+
+3. Identify major symmetric and asymmetric ciphers used in secure communications.
+
+4. Describe the importance of access control in maintaining data security within an organization.
+
+5. Illustrate the relationship between attacks, threats, and vulnerabilities in the context of data security.
+
+6. Explain the purpose of using cryptography to build digital trust between parties.
+
+7. Apply symmetric key encryption to secure file storage in cloud environments.
+
+8. Demonstrate the use of asymmetric cryptography for secure key exchange in encrypted communication.
+
+9. Utilize cryptographic methods to detect data tampering in financial transactions.
+
+10. Compare the strength and efficiency of AES and RSA in data encryption tasks.
+
+11. Analyze the risks posed by chosen plaintext and chosen ciphertext attacks on cryptographic systems.
+
+12. Examine the use of asymmetric key cryptography in digital signatures for authentication.
+
+13. Assess the effectiveness of symmetric key encryption for real-time secure communications.
+
+14. Evaluate the role of ECC in modern cryptographic applications compared to RSA.
+
+15. Judge the impact of weak access control on data confidentiality and organizational security.
+
+16. Design a secure messaging application using symmetric and asymmetric cryptographic principles.
+
+17. Develop a cryptographic policy for protecting data in a multi-user enterprise environment.
+
+18. Propose a solution for integrating cryptographic trust in a decentralized digital identity system.
+
+----------------------------------------------------------------------------------------
+MODULE II: HASH FUNCTIONS & RANDOM NUMBER GENERATION (Q19 - Q36)
+----------------------------------------------------------------------------------------
+
+19. Define the properties of one-way functions in cryptographic applications.
+
+20. List the differences between pseudo-random generators (PRGs) and true random number generators.
+
+21. Identify the main hashing algorithms in the SHA family and their key characteristics.
+
+22. Explain the use of hash functions in random number generation and their impact on cryptographic security.
+
+23. Describe the relationship between computing power and vulnerabilities in hashing algorithms.
+
+24. Summarize the cryptographic importance of strong one-way functions in securing digital communications.
+
+25. Demonstrate the implementation of a pseudo-random generator using hash functions to improve randomness.
+
+26. Apply knowledge of SHA-2 hashing to verify data integrity in a secure file transfer protocol.
+
+27. Use a strong one-way function to design a password storage mechanism resistant to brute-force attacks.
+
+28. Analyze the security implications of weak one-way functions in cryptographic systems and propose mitigation.
+
+29. Evaluate the strengths and limitations of true random number generators in cryptographic applications.
+
+30. Compare the MDS matrix construction with other cryptographic hash function components in terms of diffusion.
+
+31. Assess the impact of emerging computational technologies on the longevity of current hash algorithms.
+
+32. Critique the effectiveness of the SHA-3 algorithm compared to its predecessors in addressing cryptographic weaknesses.
+
+33. Judge the reliance on hash functions for ensuring data integrity in distributed ledger technologies.
+
+34. Propose a design for a hybrid random number generator incorporating hash functions and physical entropy sources.
+
+35. Design a password authentication system leveraging one-way functions and salting to prevent credential theft.
+
+36. Develop a strategy to transition an enterprise from SHA-1 to SHA-3 based hashing algorithms with minimal disruption.
+
+----------------------------------------------------------------------------------------
+MODULE III: SYMMETRIC CIPHERS, MACS & AUTHENTICATION (Q37 - Q54)
+----------------------------------------------------------------------------------------
+
+37. Define block cipher and stream cipher encryption mechanisms.
+
+38. List common modes of operation for block ciphers including ECB, CBC, and Counter mode.
+
+39. Identify the formal definitions of weak and strong Message Authentication Codes (MACs).
+
+40. Explain the confidentiality mechanism provided by symmetric encryption including encryption and decryption processes.
+
+41. Describe the role of cryptographic checksums and key hashes such as HMAC in ensuring data integrity.
+
+42. Illustrate the concept of authentication mechanisms using passwords, secrets, and challenge-response protocols.
+
+43. Demonstrate encryption and decryption of data using CBC mode with a block cipher.
+
+44. Apply HMAC to protect message integrity in a communication system.
+
+45. Use a challenge-response protocol to authenticate a user in a secure system.
+
+46. Analyze vulnerabilities of ECB mode and the advantages offered by CBC and Counter modes.
+
+47. Compare weak and strong MACs in terms of resistance to various attack models and practical applications.
+
+48. Investigate the impact of key management on the effectiveness of symmetric cipher confidentiality and integrity.
+
+49. Evaluate the suitability of stream ciphers compared to block ciphers in real-time communication scenarios.
+
+50. Judge the impact of cryptographic checksum vulnerabilities on data integrity assurance and suggest improvements.
+
+51. Critique the effectiveness of biometric authentication compared to traditional password or secret-based methods.
+
+52. Design a secure communication protocol incorporating block cipher encryption, MAC- based integrity, and challenge-response authentication.
+
+53. Propose a key management scheme that supports secure use of symmetric encryption and MAC algorithms in distributed systems.
+
+54. Develop an authentication system combining biometric verification with cryptographic challenge-response techniques for enhanced security.
+
+----------------------------------------------------------------------------------------
+MODULE IV: PUBLIC KEY SIGNATURES & INTERNET SECURITY PROTOCOLS (Q55 - Q72)
+----------------------------------------------------------------------------------------
+
+55. Define the formal structure of public key signature schemes including signing and verification processes.
+
+56. Recall Shamir's Secret Sharing Scheme and explain its role in secure key management.
+
+57. List major internet security protocols using public key infrastructure such as PGP, IPSEC, and SSL.
+
+58. Explain the relationship between one-way functions and secure one-time public key signatures.
+
+59. Describe zero knowledge proofs and their significance in authentication protocols.
+
+60. Illustrate the role of session keys in secure key exchange protocols.
+
+61. Demonstrate how Shamir's Secret Sharing can be used to secure distributed digital signatures in multi-party systems.
+
+62. Apply zero knowledge proof protocols to authenticate a user without disclosing passwords or private keys.
+
+63. Employ public key signature verification to validate digital documents within PGP email encryption.
+
+64. Analyze the security implications of key exchange mechanisms in IPSEC and SSL protocols.
+
+65. Contrast one-time signature schemes with traditional multi-use digital signatures regarding efficiency and security.
+
+66. Examine potential weaknesses in Shamir's Secret Sharing and mitigation techniques.
+
+67. Assess the practicality of zero knowledge proofs in large-scale authentication systems considering performance trade-offs.
+
+68. Critique the effectiveness of PGP in contemporary email security environments.
+
+69. Judge the security assurances provided by digital signatures in internet protocols against emerging quantum threats.
+
+70. Design a hybrid key exchange protocol combining classical Diffie-Hellman and post- quantum key encapsulation mechanisms.
+
+71. Propose a digital signature scheme leveraging Shamir’s Secret Sharing for distributed signing in blockchain applications.
+
+72. Develop a zero knowledge proof protocol variant tailored for privacy-preserving identity verification in mobile applications.
+
+----------------------------------------------------------------------------------------
+MODULE V: PUBLIC KEY INFRASTRUCTURE (PKI) (Q73 - Q90)
+----------------------------------------------------------------------------------------
+
+73. Explain the purpose of Public Key Infrastructure in secure communications.
+
+74. Describe the role of a Certificate Authority in Public Key Infrastructure.
+
+75. Define the concept of a Certificate Revocation List in digital security.
+
+76. Illustrate the trust model involved in a PKI using third-party authorities.
+
+77. Describe the structure and components of an X.509 certificate.
+
+78. Explain the function of root Certificate Authorities in hierarchical PKI.
+
+79. Demonstrate the process of validating a digital certificate using a trusted CA.
+
+80. Apply the concept of certificate revocation in securing an enterprise network.
+
+81. Use HTTPS and PKI certificates to secure a web-based application.
+
+82. Examine the consequences of a compromised root CA in a certificate chain.
+
+83. Compare the advantages and disadvantages of self-signed and CA-issued certificates.
+
+84. Analyze the effectiveness of CRLs versus OCSP in revocation checking.
+
+85. Assess the reliability of HTTPS in securing data transmission over public networks.
+
+86. Evaluate the necessity of certificate revocation mechanisms in PKI ecosystems.
+
+87. Judge the role of root CAs in sustaining the integrity of trust hierarchies.
+
+88. Design a secure certificate issuance policy for an organization managing internal and external services.
+
+89. Construct a PKI-enabled authentication system for a client-server architecture.
+
+90. Develop a protocol workflow that integrates certificate validation and revocation in HTTPS sessions.
+
+----------------------------------------------------------------------------------------
+MODULE VI: NETWORK THREATS & PROTECTION MECHANISMS (Q91 - Q108)
+----------------------------------------------------------------------------------------
+
+91. Describe common network threats faced by enterprise systems.
+
+92. Outline the impact of port scanning on vulnerable servers.
+
+93. Recall the basic functions of a firewall in network protection.
+
+94. Explain the mechanism of denial of service attacks and their effects.
+
+95. Illustrate the importance of intrusion detection in modern networks.
+
+96. Summarize the role of firewalls in mitigating unauthorized access.
+
+97. Apply intrusion prevention techniques to safeguard a cloud-hosted server.
+
+98. Implement port scanning countermeasures in a corporate firewall.
+
+99. Use a layered defense approach to mitigate denial of service attacks.
+
+100. Examine the limitations of firewalls in detecting internal threats.
+
+101. Analyze the effectiveness of anomaly-based intrusion detection systems.
+
+102. Compare the risks of misconfigured servers versus exposed services in a network.
+
+103. Judge the adequacy of current firewall technologies against modern threats.
+
+104. Assess the necessity of combining intrusion detection and prevention systems.
+
+105. Evaluate the role of proactive threat hunting in preventing network breaches.
+
+106. Design a defense-in-depth strategy for a university campus network.
+
+107. Construct a detection and response framework for zero-day threats in an enterprise.
+
+108. Develop a policy for mitigating insider threats in a hybrid workplace environment.
+

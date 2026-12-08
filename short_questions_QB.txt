@@ -1,0 +1,353 @@
+========================================================================================
+DATA AND INTERNET SECURITY (Course Code: PEC-CSD702C) - QUESTION BANK
+SHORT ANSWER TYPE QUESTIONS (Q1 - Q108) (Total: 108)
+========================================================================================
+
+----------------------------------------------------------------------------------------
+MODULE I: INTRODUCTION TO DATA SECURITY & CRYPTOGRAPHY (Q1 - Q18)
+----------------------------------------------------------------------------------------
+
+1. Define the concept of data security.
+Answer: Data security involves implementing strategies and measures to safeguard digital information from unauthorized access, corruption, or theft. It encompasses confidentiality, integrity, and availability of data, ensuring that only authorized individuals can access or modify the data. Techniques like encryption, access controls, and backup systems are integral to data security. It protects sensitive personal, financial, and organizational information against various threats including cyberattacks, data breaches, and insider misuse.
+
+2. List the three core goals of data security.
+Answer: The three primary goals of data security are confidentiality, integrity, and availability. Confidentiality ensures only authorized users can access sensitive information. Integrity ensures that the information remains accurate and unaltered unless changed by authorized individuals. Availability ensures that data and resources are accessible to authorized users whenever needed. These goals together help in maintaining the trustworthiness and usability of information systems across different organizational contexts.
+
+3. Identify examples of symmetric and asymmetric key algorithms.
+Answer: Symmetric key algorithms include AES (Advanced Encryption Standard) and DES (Data Encryption Standard), which use the same key for both encryption and decryption. Asymmetric key algorithms include RSA (Rivest-Shamir-Adleman) and ECC (Elliptic Curve Cryptography), which use a public-private key pair. These algorithms are used in securing communications, authenticating users, and ensuring data integrity in digital systems.
+
+4. Explain the role of confidentiality in data security.
+Answer: Confidentiality in data security ensures that sensitive information is accessed only by those who are authorized. It involves protecting data from unauthorized access through mechanisms such as encryption, access control, and authentication. By maintaining confidentiality, organizations prevent data breaches, identity theft, and leakage of trade secrets or personal information. This principle is foundational in maintaining the privacy of individuals and integrity of organizational operations.
+
+5. Describe chosen plaintext and chosen ciphertext attacks.
+Answer: In a chosen plaintext attack, the attacker selects plaintexts and observes the resulting ciphertexts to deduce the encryption key or understand the algorithm. In a chosen ciphertext attack, the attacker chooses ciphertexts and receives their decrypted plaintexts to gain insight into the key or structure of the encryption scheme. These attacks exploit the ability to interact with the cryptographic system to break encryption.
+
+6. Illustrate the function of access control in data protection.
+Answer: Access control regulates who can view or use resources in a computing environment. It is crucial for enforcing security policies and ensuring that only authorized users can access specific data. There are different types of access control models including discretionary, mandatory, and role-based access controls. These mechanisms help prevent data breaches and maintain the confidentiality and integrity of sensitive information.
+
+7. Demonstrate the use of hashing to verify data integrity.
+Answer: Hashing is applied by generating a fixed-size hash value from a data file using a hash function like SHA-256. When data is transmitted or stored, the hash value can be recalculated and compared with the original. If the values match, the data has not been altered. This method is commonly used in digital signatures, file verification systems, and blockchain technologies to ensure data has not been tampered with.
+
+8. Apply symmetric encryption to secure a file.
+Answer: To secure a file using symmetric encryption, choose an algorithm such as AES. Generate a secret key and use it to encrypt the contents of the file. The same key is then required to decrypt and access the file. This method is efficient and fast, making it suitable for encrypting large volumes of data, such as archived documents or multimedia files in secure storage.
+
+9. Implement RSA encryption for secure communication.
+Answer: RSA encryption uses a public key to encrypt messages and a private key to decrypt them. To use RSA, first generate a key pair. The sender uses the recipient's public key to encrypt the message. Only the recipient can decrypt it using their private key. This ensures that even if intercepted, the message remains unreadable, making RSA suitable for email encryption and digital signatures.
+
+10. Differentiate between AES and RSA in terms of usage.
+Answer: AES is a symmetric encryption algorithm used primarily for encrypting bulk data due to its speed and efficiency. RSA is an asymmetric algorithm used for secure key exchange and digital signatures. AES requires sharing a secret key, whereas RSA uses a public-private key pair. In practical systems, RSA is often used to securely exchange AES keys, combining the strengths of both algorithms.
+
+11. Analyze the impact of attack vectors on data security.
+Answer: Attack vectors such as phishing, malware, SQL injection, and insecure APIs serve as entry points for cyber attackers. Each vector poses different risks and requires specific countermeasures. Analyzing these helps identify vulnerabilities in systems and design appropriate defense mechanisms like firewalls, intrusion detection systems, and security awareness programs, thus strengthening the overall data security posture.
+
+12. Compare symmetric and asymmetric cryptographic techniques.
+Answer: Symmetric cryptography uses one key for encryption and decryption, making it fast but requiring secure key distribution. Asymmetric cryptography uses two keys, enhancing security but with higher computational overhead. Symmetric is ideal for data-at-rest, while asymmetric is suited for secure communications. Systems often combine both, using asymmetric encryption to securely exchange symmetric keys.
+
+13. Evaluate the effectiveness of ECC over RSA.
+Answer: ECC provides comparable security to RSA with much shorter key lengths, reducing computational load and improving efficiency, especially for mobile and IoT devices. While RSA keys of 2048 bits are common, ECC can achieve similar security with 256-bit keys. ECC's lightweight nature makes it a preferred choice for modern secure applications, though RSA remains widely adopted due to its maturity and compatibility.
+
+14. Assess the importance of availability in security systems.
+Answer: Availability ensures that systems and data are accessible to authorized users whenever needed. It involves implementing redundancy, regular backups, and DDoS protection. Without availability, critical services may be interrupted, impacting business continuity and user trust. Therefore, balancing availability with confidentiality and integrity is crucial for a comprehensive data security strategy.
+
+15. Judge the reliability of access control in preventing data breaches.
+Answer: Access control is a foundational security mechanism that, when properly configured, significantly reduces the risk of data breaches. Role-based access, multi-factor authentication, and logging access attempts enhance its reliability. However, misconfigurations, insider threats, or privilege escalation can weaken its effectiveness, so continuous monitoring and auditing are essential.
+
+16. Design a basic cryptographic system using AES and RSA.
+Answer: A secure system can be designed by using RSA for secure key exchange and AES for data encryption. First, the sender encrypts a randomly generated AES key using the recipient’s RSA public key. This encrypted key is sent along with the AES-encrypted data. The recipient decrypts the AES key with their RSA private key and then uses it to decrypt the data, ensuring confidentiality and secure transmission.
+
+17. Develop a security plan incorporating data security goals.
+Answer: A comprehensive security plan includes mechanisms for ensuring confidentiality (encryption, access controls), integrity (hashing, checksums), and availability (backup systems, failovers). It should involve risk assessment, implementation of policies, user training, and continuous monitoring. The plan must adapt to emerging threats and comply with legal and regulatory requirements to maintain a secure data environment.
+
+18. Formulate a response strategy against chosen ciphertext attacks.
+Answer: To counter chosen ciphertext attacks, implement cryptographic schemes resistant to such exploits like RSA-OAEP or CCA-secure encryption modes. Incorporate input validation, use secure padding schemes, and prevent attackers from accessing decryption oracles. Educating developers and using proven cryptographic libraries also enhances resilience. Regularly testing and updating systems reduces the risk of exploitation.
+
+----------------------------------------------------------------------------------------
+MODULE II: HASH FUNCTIONS & RANDOM NUMBER GENERATION (Q19 - Q36)
+----------------------------------------------------------------------------------------
+
+19. Define a cryptographic hash function.
+Answer: A cryptographic hash function is a mathematical algorithm that takes an input and returns a fixed-size string of bytes. The output is unique to the input, meaning any change in the input produces a significantly different output. These functions are deterministic, quick to compute, and designed to be irreversible. They are foundational in many security applications including digital signatures, integrity verification, and password storage.
+
+20. List the properties of a strong hash function.
+Answer: A strong hash function should have the following properties: pre-image resistance (infeasible to reverse the hash to find the input), second pre-image resistance (hard to find a different input with the same hash), and collision resistance (difficult to find two different inputs producing the same hash). Additionally, small changes in input should result in significantly different outputs, and the function should be fast and efficient.
+
+21. Identify examples of secure hashing algorithms.
+Answer: Secure hashing algorithms include SHA-1, SHA-2 (e.g., SHA-256 and SHA-512), and SHA-3. These are used widely for ensuring data integrity and securing digital communication. MD5 was also popular but is no longer considered secure due to discovered vulnerabilities. The SHA family, developed by the National Institute of Standards and Technology (NIST), provides strong hash functions suitable for cryptographic purposes.
+
+22. Explain the concept of a one-way function.
+Answer: A one-way function is a mathematical function that is easy to compute in one direction but extremely difficult to invert. In cryptography, it ensures that sensitive data like passwords can be hashed and stored securely. Weak one-way functions may be invertible with high computational effort, while strong one-way functions remain infeasible to reverse even with significant computing power.
+
+23. Describe the difference between weak and strong one-way functions.
+Answer: Weak one-way functions are difficult to invert but may be vulnerable under certain conditions, such as specific input patterns or advances in computing. Strong one-way functions maintain their resistance to inversion even when facing powerful algorithms or hardware. In practical cryptographic systems, strong one-way functions are preferred to resist brute force, dictionary, and pre-image attacks.
+
+24. Discuss the purpose of pseudo-random generators in security.
+Answer: Pseudo-random generators (PRGs) produce sequences of numbers that appear random but are generated using deterministic algorithms and a small initial seed. In security, they are used to generate cryptographic keys, nonces, and initialization vectors. A good PRG should be unpredictable and produce outputs that pass statistical randomness tests. PRGs are fundamental in simulations, cryptographic protocols, and secure communications.
+
+25. Apply a hash function to verify data integrity.
+Answer: To verify data integrity, compute the hash of the original data using a secure algorithm like SHA-256. When the data is received or retrieved later, recalculate the hash and compare it with the original. If the hashes match, the data has not been altered. This method is commonly used in software downloads and secure file transfers to detect tampering.
+
+26. Demonstrate the use of PRGs in key generation.
+Answer: PRGs can be used to derive cryptographic keys by generating a long, random-looking bit string from a small random seed. This output can then be partitioned to create symmetric keys or input into further cryptographic operations. In secure systems, hardware or OS-based entropy sources may provide seeds to PRGs, ensuring keys are both unpredictable and reproducible when needed.
+
+27. Utilize SHA-256 in password hashing.
+Answer: To hash a password using SHA-256, convert the password into a byte stream, then pass it through the SHA-256 function. Store only the resulting hash. When verifying, hash the input password and compare the hash values. For added security, incorporate a salt to each password before hashing, mitigating rainbow table attacks and improving resistance to collision-based breaches.
+
+28. Compare the SHA-1, SHA-2, and SHA-3 hashing algorithms.
+Answer: SHA-1 generates 160-bit hashes and is now considered insecure due to collision vulnerabilities. SHA-2 includes variants like SHA-256 and SHA-512, offering stronger resistance against attacks with different output lengths. SHA-3, based on the Keccak algorithm, uses a different design and resists certain attack vectors better. It was introduced to provide diversity and address limitations in earlier SHA versions.
+
+29. Analyze the role of hash functions in random number generation.
+Answer: Hash functions help generate pseudo-random numbers by transforming unpredictable inputs (like entropy from hardware) into uniform outputs. When used with seeds, they ensure repeatability and uniqueness in PRG outputs. The uniformity, diffusion, and non-linearity of hash functions make them suitable for generating entropy or augmenting the randomness in PRG outputs, especially where true randomness is limited.
+
+30. Evaluate the impact of computational power on hash security.
+Answer: As computational power increases, brute-force and collision attacks on hash functions become more feasible. Older functions like MD5 and SHA-1 are vulnerable due to their shorter output lengths and discovered weaknesses. Security now depends on using modern algorithms like SHA-256 and SHA-3, which provide larger digest sizes and stronger resistance to computational attacks. Security must evolve with computational advancements.
+
+31. Assess the suitability of MD5 in modern cryptographic applications.
+Answer: MD5 is no longer suitable for secure applications due to its vulnerability to collision and pre-image attacks. It has been replaced in most systems by SHA-2 and SHA-3. While MD5 may still be used for non-security applications like checksums, it fails to meet the security standards required for digital signatures, authentication, or integrity checks in secure systems.
+
+32. Judge the effectiveness of SHA-3 in resisting current attacks.
+Answer: SHA-3 uses a sponge construction and Keccak algorithm, offering resistance to length extension and side-channel attacks. Unlike SHA-1 and SHA-2, SHA-3 does not rely on the Merkle–Damgård structure. This structural difference enhances its resistance to known attacks. As of now, no practical collision or pre-image attacks have been found against SHA-3, making it a robust option for high-security applications.
+
+33. Evaluate the use of true random number generators over PRGs.
+Answer: True random number generators (TRNGs) draw from physical processes like radioactive decay or thermal noise, offering high unpredictability. However, they can be slower, more expensive, and less portable than PRGs. PRGs, though deterministic, are efficient and suitable for most applications. A hybrid approach, using TRNGs to seed PRGs, balances performance and unpredictability in modern cryptographic systems.
+
+34. Design a secure password storage system using salted hashing.
+Answer: To design a secure password storage system, generate a unique salt for each password. Combine the salt with the password and hash the result using a secure hash function like SHA-256 or SHA-3. Store the hash and the salt in the database. On login, repeat the process and compare the hash. This protects against rainbow table and dictionary attacks and ensures that identical passwords have different hashes.
+
+35. Develop a hash-based random number generation scheme.
+Answer: To create a hash-based random number generator, use a secure hash function such as SHA-256. Start with a high-entropy seed value, and repeatedly hash the current state to generate the next random value. Each hash output serves as input to the next, creating a deterministic but pseudo-random sequence. This approach ensures consistency, unpredictability, and resistance to manipulation.
+
+36. Formulate a hashing strategy for verifying file integrity at scale.
+Answer: For large-scale file integrity verification, compute a secure hash (e.g., SHA-256) for each file and store the results in a secure database. On file access or distribution, recompute the hash and compare it with the stored value. For systems with many files, organize hashes using a Merkle tree structure, which enables efficient verification and detection of tampered components within file sets or directories.
+
+----------------------------------------------------------------------------------------
+MODULE III: SYMMETRIC CIPHERS, MACS & AUTHENTICATION (Q37 - Q54)
+----------------------------------------------------------------------------------------
+
+37. Define a block cipher in cryptography.
+Answer: A block cipher is a symmetric key encryption algorithm that transforms fixed-size blocks of plaintext into ciphertext using a secret key. The same key is used for both encryption and decryption. Common block sizes are 64 or 128 bits. Algorithms such as AES and DES are examples of block ciphers. They are widely used in securing digital data by ensuring confidentiality during transmission and storage.
+
+38. List the common encryption modes used in block ciphers.
+Answer: Common encryption modes for block ciphers include Electronic Codebook (ECB), Cipher Block Chaining (CBC), Cipher Feedback (CFB), Output Feedback (OFB), and Counter (CTR) mode. Each mode determines how blocks of plaintext are processed and encrypted. These modes address various security concerns like data patterns, error propagation, and parallelization capabilities in encryption processes.
+
+39. Identify examples of stream ciphers.
+Answer: Examples of stream ciphers include RC4, Salsa20, and ChaCha20. Stream ciphers encrypt plaintext one bit or byte at a time using a keystream generated from a secret key. They are typically faster and more efficient than block ciphers for real-time applications such as voice over IP or wireless communications, where processing data in small chunks is essential.
+
+40. Explain the operation of the CBC encryption mode.
+Answer: In Cipher Block Chaining (CBC) mode, each plaintext block is XORed with the previous ciphertext block before encryption. The first block uses an initialization vector (IV). This method ensures that identical plaintext blocks produce different ciphertexts. CBC provides confidentiality and some error propagation, making it more secure than ECB. However, it is sequential and not easily parallelizable.
+
+41. Describe the difference between weak and strong MACs.
+Answer: Weak Message Authentication Codes (MACs) ensure that a given message produces a unique tag, but may be vulnerable to forgery if the message is known. Strong MACs prevent both message and tag forgery, ensuring integrity and authenticity even when an attacker knows multiple message-tag pairs. Strong MACs resist replay and chosen-message attacks, making them more secure in practical systems.
+
+42. Illustrate the role of HMAC in ensuring message integrity.
+Answer: HMAC (Hash-based Message Authentication Code) combines a cryptographic hash function with a secret key to ensure data integrity and authenticity. The key is applied to the hash function in a specific manner, providing resistance against forgery and tampering. HMAC is widely used in secure communications, such as SSL/TLS, and provides strong protection against common attacks like replay and spoofing.
+
+43. Apply the ECB mode to encrypt a data block.
+Answer: In ECB (Electronic Codebook) mode, each plaintext block is independently encrypted using the same key. To apply it, divide the message into fixed-size blocks and encrypt each block with the block cipher (e.g., AES). While simple, ECB is not secure for repetitive data patterns since identical blocks yield identical ciphertexts. It’s best used for random or non-repeating plaintext.
+
+44. Implement a password-based authentication system.
+Answer: A password-based authentication system prompts users to enter a password, which is hashed using a secure algorithm like bcrypt or SHA-256 with a salt. The hash is stored and compared with the hash of the entered password during login. This ensures that even if the stored hash is exposed, the original password remains protected from direct access or guessing attacks.
+
+45. Demonstrate the use of challenge-response authentication.
+Answer: In challenge-response authentication, the server sends a random challenge to the client. The client processes it using a secret (e.g., a password or private key) and sends the result back. The server verifies the response using the known secret. This method ensures that the secret is never transmitted, reducing the risk of interception and impersonation by attackers.
+
+46. Compare block and stream ciphers based on performance and use.
+Answer: Block ciphers process fixed-size data blocks and are typically used in file encryption and secure protocols. Stream ciphers process data bit-by-bit or byte-by-byte and are preferred in real-time systems due to lower latency. Block ciphers offer structured modes of operation, while stream ciphers rely on keystream generation. Each has strengths based on application requirements like speed, memory, and security.
+
+47. Analyze the weaknesses of ECB mode in data encryption.
+Answer: ECB mode encrypts identical plaintext blocks into identical ciphertext blocks, exposing data patterns. This lack of diffusion makes it unsuitable for encrypting structured data such as images or documents, where visual or logical patterns may persist. As a result, ECB mode is vulnerable to cryptanalysis and should be avoided in favor of modes like CBC or CTR that provide better security.
+
+48. Evaluate the role of biometrics in authentication mechanisms.
+Answer: Biometric authentication uses physical or behavioral traits such as fingerprints, facial recognition, or voice patterns to verify identity. It offers high convenience and uniqueness but may raise privacy concerns and false match risks. Unlike passwords, biometrics cannot be easily changed if compromised. Security systems must securely store and process biometric data to prevent misuse and identity theft.
+
+49. Judge the effectiveness of cryptographic checksums in integrity verification.
+Answer: Cryptographic checksums, generated using hash functions, provide a way to detect data tampering. Unlike simple checksums, cryptographic hashes like SHA-256 are resistant to collision and pre-image attacks. While effective for verifying integrity, they do not authenticate the sender. Combining them with keyed functions like HMAC enhances authenticity. Alone, checksums are suitable for integrity but insufficient for secure authentication.
+
+50. Assess the security advantages of using HMAC over plain hashes.
+Answer: HMAC integrates a secret key with a hash function, providing both integrity and authentication. Plain hashes only detect changes but can be forged if the hash is known. HMAC ensures that only those with the secret key can compute or verify the MAC, preventing unauthorized modifications and replay attacks. It significantly strengthens communication security over plain hashing.
+
+51. Evaluate the suitability of challenge-response mechanisms in modern systems.
+Answer: Challenge-response mechanisms enhance security by avoiding direct transmission of secrets. They prevent replay and impersonation attacks, especially when combined with time-sensitive challenges. These mechanisms are widely used in smart cards, network protocols, and multifactor authentication. However, their effectiveness depends on the secure handling of the challenge and secret, and may require additional hardware or cryptographic support.
+
+52. Design a secure file encryption system using block cipher modes.
+Answer: To design a secure file encryption system, use a block cipher like AES in a secure mode such as CBC or CTR. Generate a random initialization vector (IV) for each encryption session. Combine the key, IV, and mode to encrypt file blocks. For integrity, compute an HMAC over the ciphertext. Store the IV and HMAC with the file to allow secure decryption and verification.
+
+53. Create a MAC scheme using a block cipher algorithm.
+Answer: A MAC can be created by using a block cipher like AES in Cipher Block Chaining MAC (CBC-MAC) mode. Encrypt the message blocks using AES in CBC mode with a secret key, and use the last ciphertext block as the MAC. This MAC ensures message integrity and authenticity, provided that the key remains secret and the algorithm implementation resists side-channel attacks.
+
+54. Formulate an authentication system using biometrics and passwords.
+Answer: A two-factor authentication system can combine biometrics and passwords. Users enter a password and provide biometric data, such as a fingerprint. The system verifies the password hash and matches the biometric against a stored encrypted template. Both factors must be valid for access. This approach enhances security by requiring both knowledge and physical traits, reducing risks of impersonation or theft.
+
+----------------------------------------------------------------------------------------
+MODULE IV: PUBLIC KEY SIGNATURES & INTERNET SECURITY PROTOCOLS (Q55 - Q72)
+----------------------------------------------------------------------------------------
+
+55. Define the purpose of digital signatures in security.
+Answer: Digital signatures verify the authenticity and integrity of digital messages or documents. Created using the sender’s private key and verified using the public key, a digital signature ensures that the message originates from the claimed source and has not been altered. This mechanism supports authentication, integrity, and non-repudiation in secure communication.
+
+56. List the steps involved in the signing and verification process.
+Answer: In the signing process, the sender hashes the message and encrypts the hash using their private key. In verification, the recipient decrypts the signature using the sender’s public key and compares the result to a freshly generated hash of the message. A match confirms authenticity and message integrity.
+
+57. Recall the main function of Shamir’s Secret Sharing Scheme.
+Answer: Shamir’s Secret Sharing Scheme splits a secret into multiple parts (shares), and a specific threshold number of these shares is required to reconstruct the original secret. It ensures that no single participant can access the complete secret independently, thereby providing fault tolerance and improved security in distributed systems.
+
+58. Explain the relationship between one-way functions and one-time signatures.
+Answer: One-way functions are easy to compute in one direction but difficult to reverse. They form the mathematical basis for secure one-time signature schemes, ensuring that once a signature is created using such functions, it cannot be forged. This property allows for secure message authentication even under adversarial conditions.
+
+59. Describe the concept of zero-knowledge proofs.
+Answer: Zero-knowledge proofs allow a party to prove to another that they know a secret without revealing the secret itself. Through a series of interactive steps, the verifier becomes convinced of the prover’s knowledge. This concept is useful in authentication, preserving privacy while proving identity or possession of a secret.
+
+60. Illustrate the purpose of session keys in secure communication.
+Answer: Session keys are temporary symmetric keys used for encrypting data during a single session. They provide confidentiality and efficiency. Once the session ends, the keys are discarded, minimizing exposure. Session keys are typically exchanged using public-key cryptographic methods like Diffie-Hellman and are crucial for secure data exchanges.
+
+61. Use a public key scheme to verify a digital signature.
+Answer: To verify a digital signature, the verifier takes the sender's public key and the signature. The signature is decrypted to recover the message hash. A hash of the received message is computed and compared to the decrypted value. A match confirms the signature’s validity and the message’s authenticity.
+
+62. Apply Shamir’s scheme to protect a cryptographic key.
+Answer: Shamir's Secret Sharing can be used to divide a cryptographic key into several parts distributed among multiple users. Only a predefined minimum number of shares is needed to reconstruct the key. This approach prevents any single person from misusing the key, enabling secure key management and backup.
+
+63. Implement a session key using a key exchange algorithm.
+Answer: Using Diffie-Hellman, each party generates a key pair and exchanges public keys. Both compute a shared secret using their private key and the other's public key. This shared secret becomes the session key used in symmetric encryption, ensuring that even if intercepted, the session remains secure.
+
+64. Differentiate between digital signatures and message authentication codes.
+Answer: Digital signatures use asymmetric cryptography and support non-repudiation, allowing anyone with the public key to verify authenticity. MACs use symmetric keys and offer only authentication and integrity. Both sender and receiver share the same secret in MACs, while digital signatures involve private-public key pairs and support broader verification.
+
+65. Compare PGP and SSL in securing data communication.
+Answer: PGP secures email communication using asymmetric and symmetric encryption. It requires manual key management. SSL (TLS) secures internet data transmissions automatically via certificate-based authentication and symmetric session keys. While PGP suits personal messaging, SSL is more suited to real-time web-based applications and e-commerce.
+
+66. Analyze the strengths of IPSEC in securing network communication.
+Answer: IPSEC operates at the network layer and offers security through encryption (ESP), authentication (AH), and key exchange protocols. It supports secure VPN creation and transparent protection for IP packets. Its compatibility with IPv4/IPv6 and ability to operate without modifying applications make it a strong protocol for secure communication.
+
+67. Judge the effectiveness of zero-knowledge protocols in user authentication.
+Answer: Zero-knowledge protocols are effective for user authentication as they prove knowledge of a secret without exposing it. This prevents credential theft during transmission. They are particularly valuable in systems requiring high privacy. However, they can be computationally complex, making them more suitable for critical systems than everyday applications.
+
+68. Assess the advantages of using SSL in web-based applications.
+Answer: SSL (TLS) provides encrypted communication, data integrity, and server authentication. It builds user trust and ensures secure online transactions. Its integration with web browsers simplifies deployment. Despite being vulnerable to some attacks if misconfigured, properly implemented SSL is essential for protecting sensitive data online.
+
+69. Evaluate the usability of PGP for securing personal communication.
+Answer: PGP provides strong encryption and authentication for personal emails. It uses a combination of public key cryptography and symmetric encryption. Despite its security strength, PGP has a steep learning curve and requires manual key management, limiting its usability for non-technical users in everyday communication scenarios.
+
+70. Design a digital signature scheme using RSA algorithm.
+Answer: In an RSA-based signature scheme, a user hashes a message and encrypts the hash using their private key to form the signature. The recipient decrypts the signature using the sender’s public key and compares it to their own hash of the message. Matching hashes verify the message’s authenticity and integrity.
+
+71. Create a protocol that exchanges session keys securely.
+Answer: A secure protocol could use Diffie-Hellman for key exchange and digital certificates for authentication. Each party verifies the other’s certificate and then exchanges public keys. Using private keys and the other's public key, both derive a shared session key. This key is used for symmetric encryption during the session.
+
+72. Construct a zero-knowledge proof for a password-based login system.
+Answer: In a zero-knowledge login system, the server sends a challenge (random value) to the client. The client uses a cryptographic function with their password to generate a response. The server verifies this without ever seeing the password. This prevents password leaks and defends against replay and interception attacks.
+
+----------------------------------------------------------------------------------------
+MODULE V: PUBLIC KEY INFRASTRUCTURE (PKI) (Q73 - Q90)
+----------------------------------------------------------------------------------------
+
+73. Define the role of Public Key Infrastructure in key distribution.
+Answer: Public Key Infrastructure (PKI) provides a framework for securely distributing public keys to enable encrypted communication. It solves the key distribution problem by using asymmetric cryptography, where a trusted authority issues digital certificates binding public keys to identities, ensuring users can trust the authenticity of the key they receive.
+
+74. Identify the function of a certifying authority in PKI.
+Answer: A Certifying Authority (CA) is a trusted third party that issues digital certificates to verify the ownership of public keys. The CA validates identities and binds public keys to those identities by signing certificates, enabling users to trust the public keys they receive within the PKI ecosystem.
+
+75. Recall the main components of an X.509 certificate.
+Answer: An X.509 certificate typically includes the subject’s public key, identity information, issuer’s (CA’s) digital signature, serial number, validity period, and certificate policies. This standardized format enables verification and trust within PKI.
+
+76. Explain the concept behind self-signed certificates.
+Answer: Self-signed certificates are digital certificates signed by the entity that created them rather than a trusted CA. They provide encryption but lack third-party validation, so trust depends on direct acceptance. These are useful in testing or internal networks but less trusted publicly since no external verification exists.
+
+77. Describe the importance of root CA in a certificate chain.
+Answer: The root CA is the top-most trusted authority in a PKI hierarchy. Its certificate is self-signed and serves as the anchor for trust. All other certificates issued by intermediate or subordinate CAs are ultimately validated by the root CA’s signature, establishing a trust chain that users rely on to confirm the authenticity of certificates.
+
+78. Summarize the role of HTTPS in securing internet communications.
+Answer: HTTPS secures communication over the internet by combining HTTP with TLS/SSL protocols. It uses certificates issued by trusted CAs to authenticate websites and encrypt data transmissions, protecting against eavesdropping, tampering, and impersonation, thus ensuring confidentiality and integrity of user data.
+
+79. Illustrate how certificate revocation lists help maintain trust in PKI.
+Answer: Certificate Revocation Lists (CRLs) are published by CAs to list certificates that have been revoked before expiration due to compromise or policy reasons. Applications check CRLs to ensure a certificate is still valid, preventing usage of compromised or invalid certificates and maintaining trust in PKI operations.
+
+80. Demonstrate the process of establishing trust using a third party in PKI.
+Answer: Trust establishment involves a third party, typically a CA, that verifies an entity’s identity and issues a signed certificate binding the public key to the entity. Users rely on this trusted third party’s validation to accept the certificate’s authenticity, enabling secure communication without direct trust relationships among all participants.
+
+81. Apply knowledge of protocols using certificates to explain secure email communication.
+Answer: Secure email protocols like S/MIME use certificates issued by CAs to encrypt and sign emails. Certificates authenticate sender identities and enable recipients to verify signatures and decrypt messages, ensuring confidentiality, integrity, and non-repudiation of email communication within the PKI framework.
+
+82. Analyze how the compromise of a root CA affects the entire certificate trust chain.
+Answer: If a root CA is compromised, all certificates issued under its authority become untrustworthy, as the attacker could issue fraudulent certificates. This undermines the entire PKI trust chain, requiring revocation of the root certificate and reestablishment of trust via new root certificates, causing significant disruption in secure communications relying on that CA.
+
+83. Examine reasons that might lead to certificate revocation before expiry.
+Answer: Certificates may be revoked early due to private key compromise, change of ownership, errors in certificate details, or policy violations. Early revocation prevents use of compromised or invalid certificates, preserving security and trust in the PKI environment.
+
+84. Differentiate between certificate revocation methods including CRLs and OCSP.
+Answer: CRLs are periodically published lists of revoked certificates checked by clients, which may introduce latency. OCSP (Online Certificate Status Protocol) enables real-time querying of certificate status from a responder. OCSP improves efficiency and timeliness but requires online access and introduces privacy considerations, while CRLs are simpler but less dynamic.
+
+85. Assess the impact of self-signed certificates on public trust and security.
+Answer: Self-signed certificates lack third-party validation, reducing trust in public environments as users cannot verify the authenticity independently. While sufficient for private or testing contexts, their use in public settings risks man-in-the-middle attacks or impersonation, weakening security assurances inherent in PKI.
+
+86. Critique the effectiveness of PKI in preventing man-in-the-middle attacks.
+Answer: PKI effectively prevents man-in-the-middle attacks by providing authenticated public keys through trusted CAs, allowing entities to verify identities before communication. However, vulnerabilities exist if CAs are compromised or users ignore certificate warnings, which can undermine PKI’s protective mechanisms. Regular updates and vigilance are required for effectiveness.
+
+87. Evaluate the challenges in managing certificate revocation in large-scale systems.
+Answer: Managing certificate revocation in large systems is challenging due to timely distribution of CRLs, scalability of OCSP responders, and ensuring all clients check revocation status. Delays or failures can allow use of revoked certificates, while frequent updates increase network overhead, requiring balanced solutions to maintain security and performance.
+
+88. Design a protocol outline integrating PKI for securing an online voting system.
+Answer: A secure online voting protocol could use PKI to authenticate voters via certificates issued by an electoral CA. Votes would be digitally signed and encrypted using public keys of election authorities, ensuring integrity and confidentiality. Certificate revocation mechanisms would prevent compromised voter credentials from participating, while audit logs verify the election process’s transparency and trustworthiness.
+
+89. Propose a method to enhance certificate revocation checking efficiency in mobile apps.
+Answer: Enhancing revocation checking efficiency could involve caching recent OCSP responses with validity periods, using stapled OCSP responses provided by servers to reduce client queries, and selectively updating CRLs during low network usage. This hybrid approach balances real-time status verification with resource constraints typical in mobile environments, improving security without impacting user experience.
+
+90. Formulate a trust model for a decentralized PKI without a central certifying authority.
+Answer: A decentralized PKI trust model could use a web-of-trust system where users sign each other’s keys, establishing trust based on mutual endorsements. Blockchain technology could record certificates and revocations immutably, ensuring transparency and resistance to tampering. This reduces dependence on central authorities, though requires widespread participation and validation mechanisms to maintain reliable trust chains.
+
+----------------------------------------------------------------------------------------
+MODULE VI: NETWORK THREATS & PROTECTION MECHANISMS (Q91 - Q108)
+----------------------------------------------------------------------------------------
+
+91. List common network threats that affect server security.
+Answer: Common network threats include denial of service (DoS) attacks, port scanning, exploitation of server misconfigurations, malware infections, and unauthorized access attempts. These threats can disrupt services, compromise sensitive data, or allow attackers to gain control over systems. Understanding these threats is essential for implementing effective security measures.
+
+92. Define port scanning in the context of network security.
+Answer: Port scanning involves probing a server or device to identify open ports and services running on those ports. Attackers use port scanning to discover potential vulnerabilities or entry points for exploitation. Detecting port scans early can help prevent further malicious activity by enabling timely protective responses.
+
+93. Recall primary functions of a firewall in network defense.
+Answer: Firewalls monitor and control incoming and outgoing network traffic based on predetermined security rules. They block unauthorized access, filter traffic, and prevent malicious packets from reaching internal networks. Firewalls serve as a frontline defense to protect systems from external threats and help enforce security policies.
+
+94. Explain the relationship between server misconfigurations and security vulnerabilities.
+Answer: Server misconfigurations, such as default settings, open ports, or weak permissions, create exploitable weaknesses. Attackers leverage these gaps to gain unauthorized access or disrupt services. Proper configuration hardens servers, reducing attack surfaces and improving overall security posture. Understanding this relationship guides administrators in securing systems effectively.
+
+95. Describe the impact of denial of service attacks on network availability.
+Answer: Denial of Service (DoS) attacks overwhelm network resources or services with excessive traffic, causing legitimate requests to be delayed or dropped. This results in reduced availability or complete downtime, affecting users and potentially causing financial or reputational damage. Recognizing this impact helps prioritize defenses against such attacks.
+
+96. Summarize the role of intrusion detection systems in network security.
+Answer: Intrusion Detection Systems (IDS) monitor network or system activity for signs of malicious behavior or policy violations. IDS analyze traffic patterns, detect anomalies, and generate alerts, enabling administrators to respond to threats promptly. They serve as an important layer in identifying attacks that bypass preventive controls.
+
+97. Demonstrate how firewall rules can prevent unauthorized network access.
+Answer: Firewall rules specify which traffic is allowed or denied based on source/destination IPs, ports, and protocols. By blocking inbound connections to unused ports or suspicious IP addresses, firewalls prevent unauthorized access attempts. Configuring rules to permit only necessary traffic minimizes exposure and helps enforce network security policies effectively.
+
+98. Illustrate the use of port scanning detection to strengthen server defenses.
+Answer: Detection tools analyze traffic patterns for characteristics of port scanning, such as multiple connection attempts to various ports from a single source. Alerting administrators enables rapid response by blocking scanning IPs or tightening firewall rules, thus reducing the likelihood of exploitation and strengthening server defenses.
+
+99. Apply intrusion prevention system features to mitigate malicious network activity.
+Answer: Intrusion Prevention Systems (IPS) actively block detected malicious traffic in real time by dropping packets, resetting connections, or quarantining sources. Implementing IPS helps stop attacks early, minimizing damage. Configuring IPS signatures and anomaly detection enhances automated responses to network threats, supplementing firewalls and IDS.
+
+100. Analyze the consequences of firewall misconfigurations on network security.
+Answer: Misconfigured firewalls can create security gaps by allowing unauthorized traffic or blocking legitimate communication. Overly permissive rules increase exposure to attacks, while overly restrictive rules may disrupt business operations. Careful analysis and testing of firewall configurations are critical to maintain a balance between security and usability.
+
+101. Examine methods attackers use to exploit server misconfigurations during port scanning.
+Answer: Attackers identify open ports and services via scanning, then target misconfigured servers with default credentials, outdated software, or unnecessary services enabled. This facilitates unauthorized access or malware installation. Analyzing these methods helps prioritize patching, configuration reviews, and disabling unneeded services to reduce vulnerabilities.
+
+102. Differentiate between intrusion detection and intrusion prevention systems in network defense.
+Answer: IDS primarily monitors and alerts on suspicious activity without direct intervention, serving as a detection tool. IPS extends IDS capabilities by actively blocking or mitigating detected threats in real time. Both complement each other: IDS for awareness and forensic analysis, IPS for immediate prevention, providing layered security in network defense strategies.
+
+103. Assess the effectiveness of firewalls in defending against denial of service attacks.
+Answer: Firewalls can filter certain types of traffic to reduce the impact of DoS attacks but often cannot fully prevent volumetric attacks that saturate network bandwidth. Additional mechanisms like rate limiting, traffic shaping, and specialized DoS mitigation services are usually required. Therefore, firewalls are a necessary but insufficient component alone in defending against DoS attacks.
+
+104. Critique limitations of intrusion detection systems in identifying sophisticated attacks.
+Answer: IDS may generate false positives or miss zero-day or stealthy attacks that mimic legitimate traffic. Signature-based IDS require frequent updates and may fail against novel threats. Behavior-based IDS can be resource intensive and complex to tune. These limitations necessitate complementary security tools and human analysis for comprehensive protection.
+
+105. Evaluate the impact of denial of service attacks on business continuity and reputation.
+Answer: DoS attacks disrupt critical services, resulting in downtime that affects customer access, productivity, and revenue. Extended outages damage customer trust and corporate reputation, potentially causing long-term business losses. Evaluating these impacts highlights the need for robust prevention and recovery plans to maintain continuity and protect brand integrity.
+
+106. Design a layered defense strategy integrating firewalls, IDS, and IPS to protect networks.
+Answer: A layered defense includes firewalls filtering traffic at network boundaries, IDS monitoring for suspicious patterns and alerting administrators, and IPS actively blocking detected threats. Combining these ensures traffic is vetted, malicious activity identified quickly, and attacks mitigated in real time. Integration with logging and incident response processes enhances overall network security resilience.
+
+107. Propose improvements to existing intrusion detection mechanisms for handling encrypted traffic.
+Answer: Enhancements may include deploying IDS sensors at endpoints before encryption, using SSL/TLS interception proxies to inspect traffic, and leveraging behavioral anomaly detection techniques that do not rely on payload inspection. Incorporating machine learning models can improve detection of subtle threats within encrypted flows while maintaining privacy and performance balance.
+
+108. Formulate an automated response protocol for mitigating denial of service attacks in real time.
+Answer: The protocol could integrate traffic monitoring with threshold-based anomaly detection, triggering automated firewall rules or IPS blocks against offending IPs or traffic types. Rate limiting and challenge-response techniques (e.g., CAPTCHAs) help filter legitimate users from bots. Alerts sent to administrators enable manual intervention if needed, while maintaining service availability during attack mitigation.
+

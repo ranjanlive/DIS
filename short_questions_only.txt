@@ -1,0 +1,245 @@
+========================================================================================
+DATA AND INTERNET SECURITY (Course Code: PEC-CSD702C) - QUESTIONS ONLY
+SHORT ANSWER TYPE QUESTIONS (Q1 - Q108) (Total: 108)
+========================================================================================
+
+----------------------------------------------------------------------------------------
+MODULE I: INTRODUCTION TO DATA SECURITY & CRYPTOGRAPHY (Q1 - Q18)
+----------------------------------------------------------------------------------------
+
+1. Define the concept of data security.
+
+2. List the three core goals of data security.
+
+3. Identify examples of symmetric and asymmetric key algorithms.
+
+4. Explain the role of confidentiality in data security.
+
+5. Describe chosen plaintext and chosen ciphertext attacks.
+
+6. Illustrate the function of access control in data protection.
+
+7. Demonstrate the use of hashing to verify data integrity.
+
+8. Apply symmetric encryption to secure a file.
+
+9. Implement RSA encryption for secure communication.
+
+10. Differentiate between AES and RSA in terms of usage.
+
+11. Analyze the impact of attack vectors on data security.
+
+12. Compare symmetric and asymmetric cryptographic techniques.
+
+13. Evaluate the effectiveness of ECC over RSA.
+
+14. Assess the importance of availability in security systems.
+
+15. Judge the reliability of access control in preventing data breaches.
+
+16. Design a basic cryptographic system using AES and RSA.
+
+17. Develop a security plan incorporating data security goals.
+
+18. Formulate a response strategy against chosen ciphertext attacks.
+
+----------------------------------------------------------------------------------------
+MODULE II: HASH FUNCTIONS & RANDOM NUMBER GENERATION (Q19 - Q36)
+----------------------------------------------------------------------------------------
+
+19. Define a cryptographic hash function.
+
+20. List the properties of a strong hash function.
+
+21. Identify examples of secure hashing algorithms.
+
+22. Explain the concept of a one-way function.
+
+23. Describe the difference between weak and strong one-way functions.
+
+24. Discuss the purpose of pseudo-random generators in security.
+
+25. Apply a hash function to verify data integrity.
+
+26. Demonstrate the use of PRGs in key generation.
+
+27. Utilize SHA-256 in password hashing.
+
+28. Compare the SHA-1, SHA-2, and SHA-3 hashing algorithms.
+
+29. Analyze the role of hash functions in random number generation.
+
+30. Evaluate the impact of computational power on hash security.
+
+31. Assess the suitability of MD5 in modern cryptographic applications.
+
+32. Judge the effectiveness of SHA-3 in resisting current attacks.
+
+33. Evaluate the use of true random number generators over PRGs.
+
+34. Design a secure password storage system using salted hashing.
+
+35. Develop a hash-based random number generation scheme.
+
+36. Formulate a hashing strategy for verifying file integrity at scale.
+
+----------------------------------------------------------------------------------------
+MODULE III: SYMMETRIC CIPHERS, MACS & AUTHENTICATION (Q37 - Q54)
+----------------------------------------------------------------------------------------
+
+37. Define a block cipher in cryptography.
+
+38. List the common encryption modes used in block ciphers.
+
+39. Identify examples of stream ciphers.
+
+40. Explain the operation of the CBC encryption mode.
+
+41. Describe the difference between weak and strong MACs.
+
+42. Illustrate the role of HMAC in ensuring message integrity.
+
+43. Apply the ECB mode to encrypt a data block.
+
+44. Implement a password-based authentication system.
+
+45. Demonstrate the use of challenge-response authentication.
+
+46. Compare block and stream ciphers based on performance and use.
+
+47. Analyze the weaknesses of ECB mode in data encryption.
+
+48. Evaluate the role of biometrics in authentication mechanisms.
+
+49. Judge the effectiveness of cryptographic checksums in integrity verification.
+
+50. Assess the security advantages of using HMAC over plain hashes.
+
+51. Evaluate the suitability of challenge-response mechanisms in modern systems.
+
+52. Design a secure file encryption system using block cipher modes.
+
+53. Create a MAC scheme using a block cipher algorithm.
+
+54. Formulate an authentication system using biometrics and passwords.
+
+----------------------------------------------------------------------------------------
+MODULE IV: PUBLIC KEY SIGNATURES & INTERNET SECURITY PROTOCOLS (Q55 - Q72)
+----------------------------------------------------------------------------------------
+
+55. Define the purpose of digital signatures in security.
+
+56. List the steps involved in the signing and verification process.
+
+57. Recall the main function of Shamir’s Secret Sharing Scheme.
+
+58. Explain the relationship between one-way functions and one-time signatures.
+
+59. Describe the concept of zero-knowledge proofs.
+
+60. Illustrate the purpose of session keys in secure communication.
+
+61. Use a public key scheme to verify a digital signature.
+
+62. Apply Shamir’s scheme to protect a cryptographic key.
+
+63. Implement a session key using a key exchange algorithm.
+
+64. Differentiate between digital signatures and message authentication codes.
+
+65. Compare PGP and SSL in securing data communication.
+
+66. Analyze the strengths of IPSEC in securing network communication.
+
+67. Judge the effectiveness of zero-knowledge protocols in user authentication.
+
+68. Assess the advantages of using SSL in web-based applications.
+
+69. Evaluate the usability of PGP for securing personal communication.
+
+70. Design a digital signature scheme using RSA algorithm.
+
+71. Create a protocol that exchanges session keys securely.
+
+72. Construct a zero-knowledge proof for a password-based login system.
+
+----------------------------------------------------------------------------------------
+MODULE V: PUBLIC KEY INFRASTRUCTURE (PKI) (Q73 - Q90)
+----------------------------------------------------------------------------------------
+
+73. Define the role of Public Key Infrastructure in key distribution.
+
+74. Identify the function of a certifying authority in PKI.
+
+75. Recall the main components of an X.509 certificate.
+
+76. Explain the concept behind self-signed certificates.
+
+77. Describe the importance of root CA in a certificate chain.
+
+78. Summarize the role of HTTPS in securing internet communications.
+
+79. Illustrate how certificate revocation lists help maintain trust in PKI.
+
+80. Demonstrate the process of establishing trust using a third party in PKI.
+
+81. Apply knowledge of protocols using certificates to explain secure email communication.
+
+82. Analyze how the compromise of a root CA affects the entire certificate trust chain.
+
+83. Examine reasons that might lead to certificate revocation before expiry.
+
+84. Differentiate between certificate revocation methods including CRLs and OCSP.
+
+85. Assess the impact of self-signed certificates on public trust and security.
+
+86. Critique the effectiveness of PKI in preventing man-in-the-middle attacks.
+
+87. Evaluate the challenges in managing certificate revocation in large-scale systems.
+
+88. Design a protocol outline integrating PKI for securing an online voting system.
+
+89. Propose a method to enhance certificate revocation checking efficiency in mobile apps.
+
+90. Formulate a trust model for a decentralized PKI without a central certifying authority.
+
+----------------------------------------------------------------------------------------
+MODULE VI: NETWORK THREATS & PROTECTION MECHANISMS (Q91 - Q108)
+----------------------------------------------------------------------------------------
+
+91. List common network threats that affect server security.
+
+92. Define port scanning in the context of network security.
+
+93. Recall primary functions of a firewall in network defense.
+
+94. Explain the relationship between server misconfigurations and security vulnerabilities.
+
+95. Describe the impact of denial of service attacks on network availability.
+
+96. Summarize the role of intrusion detection systems in network security.
+
+97. Demonstrate how firewall rules can prevent unauthorized network access.
+
+98. Illustrate the use of port scanning detection to strengthen server defenses.
+
+99. Apply intrusion prevention system features to mitigate malicious network activity.
+
+100. Analyze the consequences of firewall misconfigurations on network security.
+
+101. Examine methods attackers use to exploit server misconfigurations during port scanning.
+
+102. Differentiate between intrusion detection and intrusion prevention systems in network defense.
+
+103. Assess the effectiveness of firewalls in defending against denial of service attacks.
+
+104. Critique limitations of intrusion detection systems in identifying sophisticated attacks.
+
+105. Evaluate the impact of denial of service attacks on business continuity and reputation.
+
+106. Design a layered defense strategy integrating firewalls, IDS, and IPS to protect networks.
+
+107. Propose improvements to existing intrusion detection mechanisms for handling encrypted traffic.
+
+108. Formulate an automated response protocol for mitigating denial of service attacks in real time.
+
